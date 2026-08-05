@@ -1,7 +1,0 @@
-pandas
-numpy
-streamlit
-joblib
-matplotlib
-scikit-learn
-
